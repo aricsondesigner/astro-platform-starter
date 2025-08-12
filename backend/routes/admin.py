@@ -2,8 +2,8 @@ from fastapi import APIRouter, HTTPException
 from typing import Optional
 from datetime import datetime
 
-from ..models import AdminSettings, AdminSettingsUpdate, APIResponse, AboutInfo, ContactInfo, SiteStats
-from ..database import admin_repo, projects_repo, templates_repo, contacts_repo
+from models import AdminSettings, AdminSettingsUpdate, APIResponse, AboutInfo, ContactInfo, SiteStats
+from database import admin_repo, projects_repo, templates_repo, contacts_repo
 
 router = APIRouter(prefix="/admin", tags=["admin"])
 
