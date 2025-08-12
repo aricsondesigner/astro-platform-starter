@@ -2,8 +2,8 @@ from fastapi import APIRouter, HTTPException, Query
 from typing import List, Optional
 from datetime import datetime
 
-from ..models import Contact, ContactCreate, APIResponse
-from ..database import contacts_repo
+from models import Contact, ContactCreate, APIResponse
+from database import contacts_repo
 
 router = APIRouter(prefix="/contact", tags=["contact"])
 
