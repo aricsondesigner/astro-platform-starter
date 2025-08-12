@@ -3,8 +3,8 @@ from typing import List, Optional
 from datetime import datetime
 from bson import ObjectId
 
-from ..models import Project, ProjectCreate, ProjectUpdate, APIResponse
-from ..database import projects_repo
+from models import Project, ProjectCreate, ProjectUpdate, APIResponse
+from database import projects_repo
 
 router = APIRouter(prefix="/projects", tags=["projects"])
 
